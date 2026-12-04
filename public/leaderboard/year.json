@@ -1,9 +1,9 @@
 {
   "period": "year",
-  "updatedAt": 1796339257743,
-  "lastFetchedAt": 1796339257743,
-  "startDate": "2025-12-03",
-  "endDate": "2026-12-03",
+  "updatedAt": 1796386905070,
+  "lastFetchedAt": 1796386905070,
+  "startDate": "2025-12-04",
+  "endDate": "2026-12-04",
   "hiddenRoles": [],
   "topByActivity": {},
   "entries": [
@@ -32716,18 +32716,18 @@
           "points": 2
         },
         {
-          "type": "PR opened",
-          "occured_at": "2026-12-02T14:02:48Z",
-          "title": "perf(v1) - avoid rebinding properties panel listeners on idle frames",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1616",
-          "points": 2
-        },
-        {
           "type": "Issue opened",
           "occured_at": "2026-12-03T10:37:26Z",
           "title": "🐞 Bug - Rack - - Attack middleware is registered 3 times in config/application.rb",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8428",
           "points": 1
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-02T14:02:48Z",
+          "title": "perf(v1) - avoid rebinding properties panel listeners on idle frames",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1616",
+          "points": 2
         },
         {
           "type": "Issue opened",
